@@ -1,0 +1,23 @@
+# Refreshes DASHBOARD.md. Run it by hand, or it runs when the list of games or the script changes.
+name: Dashboard
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [games.json, tools/dashboard.py, .github/workflows/dashboard.yml]
+permissions: {contents: write}
+concurrency: dashboard
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/dashboard.py
+      - run: cat DASHBOARD.md >> "$GITHUB_STEP_SUMMARY"
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add DASHBOARD.md
+          git diff --cached --quiet || { git commit -m "Refresh the dashboard"; git push; }
