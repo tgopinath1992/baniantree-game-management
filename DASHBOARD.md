@@ -1,6 +1,6 @@
 # Dashboard
 
-Made by `tools/dashboard.py` on 2027-01-02 07:30 UTC. Do not edit by hand.
+Made by `tools/dashboard.py` on 2027-01-02 08:44 UTC. Do not edit by hand.
 
 `planned` means the repository, tests and build setup exist, but there is no game to play yet.
 
@@ -16,8 +16,8 @@ Made by `tools/dashboard.py` on 2027-01-02 07:30 UTC. Do not edit by hand.
 | 8 | [Dragon Hatchery](https://github.com/tgopinath1992/dragon-hatchery) | vertical-slice | 0.1.0 | v0.3.0 | [success](https://github.com/tgopinath1992/dragon-hatchery/actions/runs/53264482786) | [debug-0.1.0](https://github.com/tgopinath1992/dragon-hatchery/releases/download/debug-0.1.0/dragon-hatchery-debug.apk) | 1 |
 | 9 | [Animal Sanctuary](https://github.com/tgopinath1992/animal-sanctuary) | vertical-slice | 0.1.0 | v0.3.0 | [success](https://github.com/tgopinath1992/animal-sanctuary/actions/runs/53264483511) | [debug-0.1.0](https://github.com/tgopinath1992/animal-sanctuary/releases/download/debug-0.1.0/animal-sanctuary-debug.apk) | 1 |
 | 10 | [Dungeon Explorer](https://github.com/tgopinath1992/dungeon-explorer) | vertical-slice | 0.1.0 | v0.3.0 | [success](https://github.com/tgopinath1992/dungeon-explorer/actions/runs/53264482573) | [debug-0.1.0](https://github.com/tgopinath1992/dungeon-explorer/releases/download/debug-0.1.0/dungeon-explorer-debug.apk) | 1 |
-| 11 | [Planet Restoration](https://github.com/tgopinath1992/planet-restoration) | planned | 0.0.0 | v0.1.4 | [success](https://github.com/tgopinath1992/planet-restoration/actions/runs/53245313148) | none | 1 |
-| 12 | [Village to Megacity](https://github.com/tgopinath1992/village-to-megacity) | planned | 0.0.0 | v0.1.4 | [success](https://github.com/tgopinath1992/village-to-megacity/actions/runs/53245314731) | none | 1 |
-| 13 | [Civilization Evolution](https://github.com/tgopinath1992/civilization-evolution) | planned | 0.0.0 | v0.1.4 | [success](https://github.com/tgopinath1992/civilization-evolution/actions/runs/53245289396) | none | 1 |
+| 11 | [Planet Restoration](https://github.com/tgopinath1992/planet-restoration) | vertical-slice | 0.1.0 | v0.4.1 | [success](https://github.com/tgopinath1992/planet-restoration/actions/runs/53273155250) | none | 1 |
+| 12 | [Village to Megacity](https://github.com/tgopinath1992/village-to-megacity) | vertical-slice | 0.1.0 | v0.4.1 | [success](https://github.com/tgopinath1992/village-to-megacity/actions/runs/53273155051) | none | 1 |
+| 13 | [Civilization Evolution](https://github.com/tgopinath1992/civilization-evolution) | vertical-slice | 0.1.0 | v0.4.1 | [success](https://github.com/tgopinath1992/civilization-evolution/actions/runs/53273154709) | none | 1 |
 | 14 | [Ocean Evolution](https://github.com/tgopinath1992/ocean-evolution) | planned | 0.0.0 | v0.1.4 | [success](https://github.com/tgopinath1992/ocean-evolution/actions/runs/53245292506) | none | 1 |
 | 15 | [Island Explorer](https://github.com/tgopinath1992/island-explorer) | planned | 0.0.0 | v0.1.4 | [success](https://github.com/tgopinath1992/island-explorer/actions/runs/53245292792) | none | 1 |
